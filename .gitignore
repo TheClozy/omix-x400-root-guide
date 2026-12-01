@@ -1,0 +1,27 @@
+# Firmware, disk images & OEM binaries (copyrighted - do not commit)
+*.pac
+*.bin
+*.img
+*.apk
+*.pem
+*.key
+*.zip
+*.rar
+*.7z
+
+# Executables & third-party tools
+*.exe
+*.dll
+*.sys
+*.inf
+*.cat
+
+# Working directories & logs
+backup/
+backups/
+pac_extract/
+platform-tools*/
+spd_dump*/
+logs/
+*.log
+partitions.xml
